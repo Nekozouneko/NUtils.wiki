@@ -5,9 +5,13 @@ NUtilsを導入する方法をこのページで紹介します
 ## ダウンロード
 
 [クリック](https://github.com/NekozounekoTEAM/NUtils/releases/download/Pre1.0.1/NUtils-1.0.1-SNAPSHOT.jar)してプラグインをダウンロードします。
+
+## pluginsに移動
 次に、サーバーの`plugins/`ディレクトリに`NUtils-1.0.1-SNAPSHOT.jar`を移動します。
 
 ![Plugin jar](https://cdn.discordapp.com/attachments/873053370829651999/887304443585003540/unknown.png)
+
+## サーバーを起動または再読み込みで有効化
 
 最後にサーバーを起動(または再読み込み)するとプラグインが有効化されます。
 下記の表示がログにでれば成功です。
