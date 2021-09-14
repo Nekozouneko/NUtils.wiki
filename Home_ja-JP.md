@@ -8,4 +8,4 @@
 NUtilsは nekozounekoTEAM の Taitaitatata が開発したユーティリティプラグインです。
 
 
-### NUtils (C) Nekozouneko TEAM 2021, All Rights Reserved.
+#### NUtils (C) Nekozouneko TEAM 2021, All Rights Reserved.
