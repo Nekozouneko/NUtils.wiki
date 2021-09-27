@@ -7,7 +7,7 @@ NUtilsを導入する方法をこのページで紹介します
 [クリック](https://github.com/NekozounekoTEAM/NUtils/releases/download/Pre1.0.3/NUtils-1.0.3-PreRelease.jar)してプラグインをダウンロードします。
 
 ## pluginsに移動
-次に、サーバーの`plugins/`ディレクトリに`NUtils-1.0.2-PreRelease.jar`を移動します。
+次に、サーバーの`plugins/`ディレクトリに`NUtils-1.0.3-PreRelease.jar`を移動します。
 
 ![Plugin jar](https://cdn.discordapp.com/attachments/873053370829651999/887304443585003540/unknown.png)
 
