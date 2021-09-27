@@ -4,7 +4,7 @@ NUtilsを導入する方法をこのページで紹介します
 
 ## ダウンロード
 
-[クリック](https://github.com/NekozounekoTEAM/NUtils/releases/download/Pre1.0.2/NUtils-1.0.2-PreRelease.jar)してプラグインをダウンロードします。
+[クリック](https://github.com/NekozounekoTEAM/NUtils/releases/download/Pre1.0.3/NUtils-1.0.3-PreRelease.jar)してプラグインをダウンロードします。
 
 ## pluginsに移動
 次に、サーバーの`plugins/`ディレクトリに`NUtils-1.0.2-PreRelease.jar`を移動します。
